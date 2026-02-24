@@ -1,0 +1,46 @@
+/* estilos/supervisor.css */
+/* Estilos adicionales para la ventana del Supervisor */
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #ECEFF1;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #CFD8DC;
+    -fx-padding: 8 16 8 16;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #1a237e;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-view {
+    -fx-border-color: #BDBDBD;
+    -fx-border-width: 1;
+}
+
+.table-view .column-header {
+    -fx-background-color: #1a237e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F5F5F5;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #1565C0;
+    -fx-text-fill: white;
+}
